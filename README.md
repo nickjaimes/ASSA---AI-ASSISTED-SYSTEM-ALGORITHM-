@@ -179,3 +179,17 @@ Saitama, Japan
 Advancing plural intelligence architectures through
 stability, governance, and responsible system design.
 
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. Deep Dive: ASSA (AI-Assisted System Algorithm) Architecture`
+2. `2. HYBRID INTELLIGENT ALGORITHM (HIA)`
+3. `3. ASSA - Enhanced with SMART CONNECTIVITY & CROSS-PLATFORM INTEGRATION`
+4. `4. TECHNICAL SPECIFICATIONS`
+5. `5. TECHNICAL IMPLEMENTATION`
+6. `6. TECHNICAL WHITEPAPER`
+7. `7. COMPLETE PROJECT PACKAGE`
+8. `8. FINALE`
+9. `9. 🚀 AUTONOMOUS ASSA (A-ASSA) - COMPLETE ARCHITECTURE`
